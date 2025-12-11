@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Early Wood Montessori | Montessori Preschool & Primary School in McKinney, TX</title>
+    <meta name="description" content="Trusted Montessori preschool, primary school, and day care in McKinney, TX. Serving Frisco, Allen, Prosper & Collin County with authentic Montessori programs.">
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #2c5e4a;
+            --secondary: #8d6e63;
+            --accent: #d4af37;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --gray: #6c757d;
+            --success: #4caf50;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            font-size: 28px;
+            color: var(--primary);
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            text-align: right;
+        }
+        
+        .phone {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+        
+        .address {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 94, 74, 0.85), rgba(44, 94, 74, 0.9)), url('https://images.unsplash.com/photo-1513137324310-6c1e77628716?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid var(--accent);
+        }
+        
+        .cta-button:hover {
+            background: transparent;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        /* Programs Section */
+        .programs {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--primary);
+            position: relative;
+            font-size: 2.2rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent);
+            margin: 15px auto;
+        }
+        
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .program-card {
+            background: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .program-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .program-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .program-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* About Section */
+        .about {
+            padding: 80px 0;
+            background: linear-gradient(to right, #e8f5e9, #f1f8e9);
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+        }
+        
+        .about-text p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Principles Section */
+        .principles {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .principle-card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .principle-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .principle-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* Service Area */
+        .service-area {
+            padding: 80px 0;
+            background: linear-gradient(to right, var(--primary), #38705b);
+            color: white;
+            text-align: center;
+        }
+        
+        .service-area h2 {
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+        }
+        
+        .cities {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .city {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(rgba(44, 94, 74, 0.9), rgba(44, 94, 74, 0.9)), url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .cta-content h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cta-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--accent);
+        }
+        
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .contact-icon {
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .contact-info {
+                text-align: center;
+            }
+            
+            .hero {
+                padding: 70px 0;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .cta-button {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.6rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-icon">🌳</div>
+                <h1>Early Wood Montessori</h1>
+            </div>
+            <div class="contact-info">
+                <div class="phone">(972) 346-7079</div>
+                <div class="address">10101 Westridge Blvd #102, McKinney, TX 75072</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>Authentic Montessori Education in McKinney, TX</h2>
+            <p>Trusted Montessori preschool, primary school, and full-day care programs serving McKinney, Frisco, Allen, Prosper, and all of Collin County. Where every child grows with confidence, creativity, and independence.</p>
+            <a href="tel:9723467079" class="cta-button">Schedule a Tour Today</a>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs">
+        <div class="container">
+            <h2 class="section-title">Our Programs</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-icon">👶</div>
+                    <h3>Montessori Preschool</h3>
+                    <p>For toddlers and preschoolers (ages 18 months-6 years). Hands-on learning in a nurturing environment that fosters independence and curiosity.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">📚</div>
+                    <h3>Primary School</h3>
+                    <p>Elementary-aged children (6-12 years) develop critical thinking, collaboration, and academic excellence through authentic Montessori curriculum.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">🎨</div>
+                    <h3>Early Enrichment</h3>
+                    <p>Specialized programs that enhance cognitive, social, and emotional development through art, music, nature, and practical life activities.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">⏰</div>
+                    <h3>Full-Day Day Care</h3>
+                    <p>Consistent, high-quality care with flexible scheduling for working families. Extended hours with Montessori-based learning throughout the day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose Early Wood Montessori?</h2>
+                    <p>At Early Wood Montessori, we offer a nurturing Montessori preschool, primary, and day care program for children in McKinney, TX, and nearby communities including Frisco, Allen, and Prosper. Guided by authentic Montessori principles, our experienced teachers provide individualized learning experiences that foster independence, creativity, and confidence.</p>
+                    <p>From toddler and preschool programs to early childhood enrichment and full-day care, we create a safe, engaging environment where children love to learn and grow. Whether you're looking for a trusted Montessori school, preschool, or day care center, Early Wood Montessori delivers exceptional early education rooted in discovery and joy.</p>
+                    <p>Our child-centered approach ensures each student receives personalized attention in small classes with certified Montessori educators who understand how children learn best.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1523408982920-f7ab39d51f13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Montessori Classroom at Early Wood Montessori">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="principles">
+        <div class="container">
+            <h2 class="section-title">Our Core Principles</h2>
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <div class="principle-icon">🎯</div>
+                    <h3>Individualized Learning</h3>
+                    <p>Each child progresses at their own pace with personalized learning plans tailored to their unique strengths and interests.</p>
+                </div>
+                <div class="principle-card">
+                    <div class="principle-icon">💡</div>
+                    <h3>Creativity & Confidence</h3>
+                    <p>We nurture natural curiosity and self-expression, helping children develop confidence in their abilities and ideas.</p>
+                </div>
+                <div class="principle-card">
+                    <div class="principle-icon">🤝</div>
+                    <h3>Safe & Nurturing</h3>
+                    <p>Our environment is designed to be a peaceful, orderly, and emotionally secure space where children feel valued and respected.</p>
+                </div>
+                <div class="principle-card">
+                    <div class="principle-icon">🌱</div>
+                    <h3>Authentic Montessori</h3>
+                    <p>We follow Dr. Maria Montessori's original philosophy with certified guides and AMI/AMS-aligned materials and practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area -->
+    <section class="service-area">
+        <div class="container">
+            <h2> Proudly Serving Collin County</h2>
+            <p>We welcome families from all surrounding communities with convenient access and flexible scheduling</p>
+            <div class="cities">
+                <div class="city">McKinney</div>
+                <div class="city">Frisco</div>
+                <div class="city">Allen</div>
+                <div class="city">Prosper</div>
+                <div class="city">Plano</div>
+                <div class="city">Celina</div>
+                <div class="city">Melissa</div>
+                <div class="city">Princeton</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container cta-content">
+            <h2>Ready to Enroll Your Child?</h2>
+            <p>Discover why families across Collin County trust Early Wood Montessori for authentic Montessori education. Schedule your personalized tour today and see our nurturing environment in action.</p>
+            <a href="tel:9723467079" class="cta-button">Call (972) 346-7079</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Early Wood Montessori</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>10101 Westridge Blvd #102<br>McKinney, TX 75072</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>(972) 346-7079</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>info@earlywoodmontessori.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#">Montessori Preschool</a></li>
+                        <li><a href="#">Primary School</a></li>
+                        <li><a href="#">Toddler Programs</a></li>
+                        <li><a href="#">Full-Day Day Care</a></li>
+                        <li><a href="#">Early Enrichment</a></li>
+                        <li><a href="#">Summer Camps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Service Areas</h3>
+                    <ul>
+                        <li><a href="#">McKinney</a></li>
+                        <li><a href="#">Frisco</a></li>
+                        <li><a href="#">Allen</a></li>
+                        <li><a href="#">Prosper</a></li>
+                        <li><a href="#">Plano</a></li>
+                        <li><a href="#">Celina</a></li>
+                        <li><a href="#">Melissa</a></li>
+                        <li><a href="#">Princeton</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="https://g.page/r/CaSRLjSkHqObEBM/review" target="_blank">Google Reviews</a></li>
+                        <li><a href="https://www.brownbook.net/business/54376417/early-wood-montessori" target="_blank">Brownbook</a></li>
+                        <li><a href="https://www.provenexpert.com/early-wood-montessori/" target="_blank">Proven Expert</a></li>
+                        <li><a href="https://www.hotfrog.com/company/49371413836a7d96903731c43e009ba6/early-wood-montessori/mckinney/private-specialized-schools" target="_blank">Hotfrog</a></li>
+                        <li><a href="https://www.callupcontact.com/b/businessprofile/Early_Wood_Montessori/9830734" target="_blank">CallUp Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Early Wood Montessori. All rights reserved. | Montessori Preschool & Primary School in McKinney, TX
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation for program cards on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const programCards = document.querySelectorAll('.program-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            programCards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+            
+            // Phone number click tracking
+            const phoneLinks = document.querySelectorAll('a[href^="tel"]');
+            phoneLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    // In a real implementation, you might track this event
+                    console.log('Phone call initiated');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
